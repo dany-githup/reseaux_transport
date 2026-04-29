@@ -1,0 +1,14 @@
+D:\exercicePOO\flotte\obj\Debug\net10.0\flotte.GeneratedMSBuildEditorConfig.editorconfig
+D:\exercicePOO\flotte\obj\Debug\net10.0\flotte.AssemblyInfoInputs.cache
+D:\exercicePOO\flotte\obj\Debug\net10.0\flotte.AssemblyInfo.cs
+D:\exercicePOO\flotte\obj\Debug\net10.0\flotte.csproj.CoreCompileInputs.cache
+D:\exercicePOO\flotte\bin\Debug\net10.0\flotte.exe
+D:\exercicePOO\flotte\bin\Debug\net10.0\flotte.deps.json
+D:\exercicePOO\flotte\bin\Debug\net10.0\flotte.runtimeconfig.json
+D:\exercicePOO\flotte\bin\Debug\net10.0\flotte.dll
+D:\exercicePOO\flotte\bin\Debug\net10.0\flotte.pdb
+D:\exercicePOO\flotte\obj\Debug\net10.0\flotte.dll
+D:\exercicePOO\flotte\obj\Debug\net10.0\refint\flotte.dll
+D:\exercicePOO\flotte\obj\Debug\net10.0\flotte.pdb
+D:\exercicePOO\flotte\obj\Debug\net10.0\flotte.genruntimeconfig.cache
+D:\exercicePOO\flotte\obj\Debug\net10.0\ref\flotte.dll
